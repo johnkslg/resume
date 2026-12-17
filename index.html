@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>John Krajewski | Resume</title>
+  <meta name="description" content="John Krajewski | Game Studio Founder, CEO, and Engineer. Founder of Strange Loop Games (Eco) and Co-Founder & CEO of DreamForge Games.">
+  <meta property="og:title" content="John Krajewski | Resume">
+  <meta property="og:description" content="Game Studio Founder | CEO | Engineer. Founder of Strange Loop Games (Eco) and Co-Founder & CEO of DreamForge Games.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://johnkslg.github.io/resume/">
+  <style>
+    :root {
+      --navy: #1b365d;
+      --text: #1c1f24;
+      --muted: #5a6472;
+      --rule: #1b365d;
+      --bg: #f3f5f8;
+      --paper: #ffffff;
+      --accent: #1b365d;
+      --accent-hover: #132846;
+      --border: #d8dee6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.48;
+      font-size: 14.5px;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #f6f8fa;
+    }
+
+    .page-wrap {
+      padding: 28px 16px 48px;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 46px 54px 44px;
+      border-radius: 4px;
+      box-shadow: 0 2px 16px rgba(16, 24, 40, 0.08);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .contact {
+      font-size: 13.5px;
+      color: var(--text);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 10px;
+    }
+
+    .contact a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      color: var(--navy);
+      text-decoration: underline;
+    }
+
+    .sep {
+      color: var(--muted);
+    }
+
+    section {
+      margin-top: 16px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      padding-bottom: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--navy);
+      border-bottom: 1.25px solid var(--rule);
+      text-transform: uppercase;
+    }
+
+    .summary p {
+      margin: 0;
+    }
+
+    .role {
+      margin-bottom: 12px;
+    }
+
+    .role:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      font-size: 14.5px;
+      line-height: 1.35;
+    }
+
+    .role-title {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .role-company {
+      font-weight: 400;
+      color: var(--text);
+    }
+
+    .role-meta {
+      font-size: 12.5px;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .inline-list {
+      margin: 0;
+    }
+
+    .edu-line {
+      margin: 0;
+    }
+
+    .edu-dates {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 13px;
+      margin-left: 6px;
+    }
+
+    @media (max-width: 640px) {
+      .toolbar {
+        padding: 10px 12px;
+      }
+
+      .toolbar-title {
+        font-size: 13px;
+      }
+
+      .btn {
+        padding: 6px 10px;
+        font-size: 12.5px;
+      }
+
+      .btn-print {
+        display: none;
+      }
+
+      .page-wrap {
+        padding: 12px 8px 32px;
+      }
+
+      .sheet {
+        padding: 26px 20px 28px;
+      }
+
+      h1 {
+        font-size: 22px;
+        letter-spacing: 0.12em;
+      }
+
+      .sep {
+        display: none;
+      }
+
+      .contact {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 10.5pt;
+        line-height: 1.38;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page-wrap {
+        padding: 0;
+      }
+
+      .sheet {
+        max-width: none;
+        padding: 0.35in 0.45in;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-title">John Krajewski | Resume</div>
+    <div class="toolbar-actions">
+      <button class="btn btn-secondary btn-print" type="button" onclick="window.print()">Print</button>
+      <a class="btn btn-primary" href="John-Krajewski-Resume.pdf" download="John-Krajewski-Resume.pdf">Download PDF</a>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+    <main class="sheet">
+      <header>
+        <h1>JOHN KRAJEWSKI</h1>
+        <div class="subtitle">Game Studio Founder &nbsp;|&nbsp; CEO &nbsp;|&nbsp; Engineer</div>
+        <div class="contact">
+          <span>Miami, Florida</span>
+          <span class="sep">&middot;</span>
+          <a href="mailto:john@strangeloopgames.com">john@strangeloopgames.com</a>
+          <span class="sep">&middot;</span>
+          <a href="tel:+12066195859">206-619-5859</a>
+          <span class="sep">&middot;</span>
+          <a href="https://www.linkedin.com/in/john-krajewski" target="_blank" rel="noopener">linkedin.com/in/john-krajewski</a>
+        </div>
+      </header>
+
+      <section class="summary">
+        <h2>Summary</h2>
+        <p>Founder, CEO, and hands-on engineer with over twenty years building games and the technology underneath them. Founded Strange Loop Games and led the creation of Eco, a simulation-driven multiplayer world that began as a US Department of Education funded project and went on to earn over $20M in revenue across more than 800,000 copies sold on Steam, growing the studio to 35 people. Now co-founder and CEO of DreamForge Games, an AI platform that generates personalized story games on PC and mobile. Earlier career as an AI and gameplay programmer on console titles at Electronic Arts and Midway, and principal investigator on four federal SBIR research grants.</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="role">
+          <div class="role-header"><span class="role-title">Co-Founder &amp; CEO</span> &nbsp;&middot;&nbsp; <span class="role-company">DreamForge Games</span></div>
+          <div class="role-meta">Jul 2025 - Present &nbsp;|&nbsp; Remote</div>
+          <ul>
+            <li>Building DreamForge, an AI video game generator that creates a personalized story game for each player, either from scratch or shaped by images from the player's own life.</li>
+            <li>Shipped a closed beta running on PC, iOS, and Android, with every game asset generated on demand.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-header"><span class="role-title">Founder &amp; CEO</span> &nbsp;&middot;&nbsp; <span class="role-company">Strange Loop Games</span></div>
+          <div class="role-meta">Oct 2008 - Present &nbsp;|&nbsp; Seattle, WA</div>
+          <ul>
+            <li>Designed, funded, and created the game Eco with a team of 35 developers.</li>
+            <li>Launched Eco into Steam Early Access, where it has grown past 800,000 copies sold and continues to expand toward a live-service platform game.</li>
+            <li>Served as principal investigator on four SBIR grants from the US Department of Education and the National Science Foundation, with research partners at the University of Washington and the University of Illinois.</li>
+            <li>Ran a Kickstarter campaign for Eco that finished at double its funding goal.</li>
+            <li>Designed, programmed, and oversaw development of the educational games Sim Cell and Code Breakers for Amplify, distributed to students worldwide on tablets.</li>
+            <li>Designed and developed the liquid-physics game Vessel, released on Steam and PS3 in 2012, writing the entire game engine and liquid physics system from scratch, including creatures made of moving liquid.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-header"><span class="role-title">Lead AI Programmer</span> &nbsp;&middot;&nbsp; <span class="role-company">Electronic Arts</span></div>
+          <div class="role-meta">Nov 2005 - Nov 2008</div>
+          <ul>
+            <li>Built the AI systems and character behaviors for an open world Batman title set in a dynamic Gotham City.</li>
+            <li>Developed and shipped the PS2 title Destroy All Humans 2 as an AI and gameplay programmer.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-header"><span class="role-title">Programmer</span> &nbsp;&middot;&nbsp; <span class="role-company">Midway Games</span></div>
+          <div class="role-meta">2003 - 2005</div>
+          <ul>
+            <li>Designed core AI systems for This Is Vegas, an open world console and PC title.</li>
+            <li>Worked on the Lord of the Rings series as a gameplay and technology programmer.</li>
+            <li>Worked on The Suffering I and II as a gameplay and technology programmer.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Shipped Titles</h2>
+        <p class="inline-list">Eco &nbsp;&middot;&nbsp; DreamForge &nbsp;&middot;&nbsp; Vessel &nbsp;&middot;&nbsp; Sim Cell &nbsp;&middot;&nbsp; Code Breakers &nbsp;&middot;&nbsp; Destroy All Humans 2 &nbsp;&middot;&nbsp; The Suffering I and II &nbsp;&middot;&nbsp; Lord of the Rings</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <p class="edu-line"><strong>B.S. Computer Science</strong> &nbsp;&middot;&nbsp; University of Washington <span class="edu-dates">1998 - 2002</span></p>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <p class="inline-list">Game development &nbsp;&middot;&nbsp; Game design &nbsp;&middot;&nbsp; Game programming &nbsp;&middot;&nbsp; Gameplay systems &nbsp;&middot;&nbsp; Game AI &nbsp;&middot;&nbsp; Simulation and physics engines &nbsp;&middot;&nbsp; Engine architecture &nbsp;&middot;&nbsp; Console and mobile development &nbsp;&middot;&nbsp; AI products &nbsp;&middot;&nbsp; Studio leadership &nbsp;&middot;&nbsp; Fundraising and grant research</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
